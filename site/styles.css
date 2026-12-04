@@ -197,3 +197,27 @@ p { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* ——— Partage, pages légales et pied de page (ajouts conformité) ——— */
+.partage { padding-block: 2.5rem; border-top: 1px solid var(--ligne); }
+.partage h2 { font-size: clamp(1.8rem, 3vw, 2.3rem); margin-bottom: .5rem; }
+.partage p { color: var(--muted); max-width: 60ch; }
+.partage ul { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; padding: 0; margin: 1rem 0 .5rem; }
+.partage a, .partage button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1rem; border-radius: 999px;
+  border: 1px solid var(--ligne); background: transparent; color: var(--ivoire); font: 500 1rem/1 var(--texte); text-decoration: none; cursor: pointer; }
+.partage a:hover, .partage button:hover { border-color: var(--or); }
+.partage .etat { min-height: 1.5em; font-size: .95rem; }
+.legal { max-width: 46rem; padding-block: 2rem 4rem; }
+.legal h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); margin-bottom: 1rem; }
+.legal h2 { font-size: 1.8rem; margin: 2.5rem 0 .75rem; }
+.legal h3 { font-family: var(--texte); font-size: 1.05rem; margin: 1.5rem 0 .4rem; }
+.legal p, .legal li { max-width: 68ch; }
+.legal table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+.legal th, .legal td { text-align: left; vertical-align: top; padding: .6rem .5rem; border-bottom: 1px solid var(--ligne); }
+.legal th { color: var(--or-clair); font-weight: 600; }
+.legal .a-completer { background: rgba(212,175,106,.18); padding: 0 .25em; border-radius: 4px; }
+.legal .encadre { border: 1px solid var(--ligne); border-radius: 12px; padding: 1rem 1.25rem; margin: 1rem 0; }
+.legal button { min-height: 44px; padding: 0 1.2rem; border-radius: 999px; border: 1px solid var(--or); background: var(--or); color: var(--sur-or); font: 600 1rem/1 var(--texte); cursor: pointer; }
+.legal .table-defile { overflow-x: auto; }
+.pied nav a { color: inherit; }
+.legal p, .legal ul { margin: 0 0 .9rem; }

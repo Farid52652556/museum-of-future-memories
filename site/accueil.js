@@ -32,10 +32,10 @@
     merciTitre.textContent = dejaInscrit ? "Bon retour au musée !" : "C'est noté !";
     merciTexte.textContent = "";
     merciTexte.append(
-      dejaInscrit ? "Votre compte existe déjà : vous serez informé des nouveautés du futur à l'adresse "
-                  : "Vous serez informé des nouveautés du futur à l'adresse ",
+      dejaInscrit ? "Votre compte existe déjà dans ce navigateur, avec l'adresse "
+                  : "Votre compte est enregistré dans ce navigateur, avec l'adresse ",
       Object.assign(document.createElement("strong"), { textContent: email }),
-      "."
+      ". Elle n'a été envoyée à personne."
     );
   }
 
@@ -60,6 +60,14 @@
   fenetre.querySelector("[data-fermer]").addEventListener("click", () => fenetre.close());
   // un clic en dehors du panneau ferme la fenêtre (Échap aussi, nativement)
   fenetre.addEventListener("click", (e) => { if (e.target === fenetre) fenetre.close(); });
+
+  // suppression du compte : on efface tout ce que le site a écrit dans le navigateur pour ce compte
+  fenetre.querySelector("[data-supprimer]").addEventListener("click", () => {
+    try { localStorage.removeItem(CLE); } catch { /* rien à effacer */ }
+    effacerErreur();
+    formulaire.reset();
+    montrer("question");
+  });
 
   champ.addEventListener("input", () => { if (champ.getAttribute("aria-invalid") && champ.checkValidity()) effacerErreur(); });
 

@@ -6,11 +6,11 @@
   <title>Visite du 1er étage, 2016–2026 — Musée des Souvenirs du Futur</title>
   <meta name="description" content="Visitez le 1er étage du Musée des Souvenirs du Futur en photos ou en mode texte : 32 réussites humaines de 2016 à 2026.">
   <meta name="theme-color" content="#0b0f1a">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="polices.css">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add("js")</script>
+  <script src="audience.js" defer></script>
+  <script src="partage.js" defer></script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -338,12 +338,25 @@
         </div>
       </div>
     </section>
+    <section class="partage conteneur" aria-labelledby="partage-titre" data-partage data-texte="Je visite le Musée des Souvenirs du Futur : 40 ans de réussites humaines, 2006–2046">
+      <h2 id="partage-titre">Partager le musée</h2>
+      <p>Ces boutons sont de simples liens : aucun réseau social n'est contacté tant que vous ne cliquez pas.</p>
+      <ul>
+        <li><a data-reseau="facebook" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a data-reseau="x" href="https://x.com/intent/post" target="_blank" rel="noopener noreferrer">X</a></li>
+        <li><a data-reseau="linkedin" href="https://www.linkedin.com/sharing/share-offsite/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a data-reseau="bluesky" href="https://bsky.app/intent/compose" target="_blank" rel="noopener noreferrer">Bluesky</a></li>
+        <li><button type="button" data-copier hidden>Copier le lien</button></li>
+      </ul>
+      <p class="etat" data-partage-etat aria-live="polite"></p>
+    </section>
   </main>
 
   <footer class="pied">
     <div class="conteneur">
       <p>Musée des Souvenirs du Futur · Nuit de l'Info 2026</p>
       <p>Images réalisées avec Blender · <a href="index.html">Retour à l'accueil</a></p>
+      <nav aria-label="Informations légales"><p><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité et traceurs</a></p></nav>
     </div>
   </footer>
 

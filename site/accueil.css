@@ -180,3 +180,10 @@ img { display: block; }
   .entree[open], .entree[open]::backdrop { animation: none; }
   .porte-texte svg, .btn { transition: none; }
 }
+
+/* liens légaux, toujours visibles en bas de l'accueil */
+.pied-accueil { position: fixed; right: 0; bottom: 0; z-index: 5; display: flex; gap: 1rem; padding: .5rem 1rem;
+  font-size: .8rem; background: rgba(11, 15, 26, .55); }
+.pied-accueil a { color: var(--blanc); }
+.note-donnees { margin-top: .9rem; font-size: .82rem; color: var(--texte-doux); }
+.note-donnees a { color: inherit; }

@@ -6,12 +6,11 @@
   <title>Musée des Souvenirs du Futur — 2006–2046</title>
   <meta name="description" content="Un musée numérique gratuit : quarante ans de réussites humaines, de 2006 à 2046, dans un palais à la française.">
   <meta name="theme-color" content="#0b0f1a">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap">
+  <link rel="stylesheet" href="polices.css">
   <link rel="preload" as="image" href="assets/facade-1920.webp" imagesrcset="assets/facade-1280.webp 1280w, assets/facade-1920.webp 1920w, assets/facade-2560.webp 2560w" imagesizes="(min-aspect-ratio: 16/9) 100vw, 177.78vh">
   <link rel="stylesheet" href="accueil.css">
   <script src="accueil.js" defer></script>
+  <script src="audience.js" defer></script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -55,7 +54,7 @@
       <div class="etape" data-etape="question">
         <p class="surtitre">Entrée libre</p>
         <h2 id="entree-titre-question">Bienvenue au musée</h2>
-        <p>Souhaitez-vous créer un compte pour être informé des nouveautés du futur ?</p>
+        <p>Souhaitez-vous créer un compte, gardé dans ce navigateur, pour retrouver votre visite ?</p>
         <div class="actions">
           <button class="btn btn-plein" type="button" data-aller="compte">Créer un compte</button>
           <a class="btn btn-ligne" href="visite.html">Visiter sans compte <svg aria-hidden="true"><use href="#i-fleche"/></svg></a>
@@ -64,12 +63,13 @@
 
       <div class="etape" data-etape="compte" hidden>
         <p class="surtitre">Créer un compte</p>
-        <h2 id="entree-titre-compte">Restez informé</h2>
-        <p>Recevez un message quand de nouvelles réussites du futur entrent au musée.</p>
+        <h2 id="entree-titre-compte">Votre compte</h2>
+        <p>Votre adresse est enregistrée <strong>uniquement dans ce navigateur</strong> : elle n'est envoyée ni au musée ni à personne d'autre, et aucun e-mail ne vous sera adressé.</p>
         <form class="formulaire" novalidate>
           <label for="entree-email">Adresse e-mail</label>
           <input id="entree-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="entree-email-erreur">
           <p class="erreur" id="entree-email-erreur" aria-live="polite"></p>
+          <p class="note-donnees">Facultatif. Vous pouvez supprimer ce compte à tout moment, ici ou en effaçant les données du site dans votre navigateur. <a href="confidentialite.html#compte">En savoir plus</a></p>
           <div class="actions">
             <button class="btn btn-plein" type="submit">Créer mon compte</button>
             <button class="btn btn-ligne" type="button" data-aller="question">Retour</button>
@@ -83,9 +83,15 @@
         <p data-merci-texte></p>
         <div class="actions">
           <a class="btn btn-plein" href="visite.html">Commencer la visite <svg aria-hidden="true"><use href="#i-fleche"/></svg></a>
+          <button class="btn btn-ligne" type="button" data-supprimer>Supprimer mon compte</button>
         </div>
       </div>
     </div>
   </dialog>
+
+  <footer class="pied-accueil">
+    <a href="mentions-legales.html">Mentions légales</a>
+    <a href="confidentialite.html">Confidentialité</a>
+  </footer>
 </body>
 </html>
